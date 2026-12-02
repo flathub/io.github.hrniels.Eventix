@@ -87,7 +87,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/hrniels/eventix.git",
-                    "commit": "8626d68ecc394a477d4da13895f5f2a1ed96a089",
+                    "commit": "5a758ccead93dca4de97ee955382b80036b62c92",
                     "disable-submodules": true
                 },
                 "cargo-sources.json"
