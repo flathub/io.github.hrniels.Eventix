@@ -1,7 +1,7 @@
 {
     "app-id": "io.github.hrniels.Eventix",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "sdk-extensions": [
         "org.freedesktop.Sdk.Extension.rust-stable",
@@ -59,7 +59,7 @@
                 }
             },
             "build-commands": [
-                "mvn --offline install -Dmaven.repo.local=flatpak/java-deps",
+                "mvn --offline install -DskipTests -Dmaven.repo.local=flatpak/java-deps",
                 "ant prepare-dist",
                 "install -Dm755 dist/davmail /app/bin/davmail",
                 "install -D dist/davmail.jar /app/bin/davmail.jar",
@@ -71,7 +71,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/hrniels/davmail.git",
-                    "commit": "8680b6deadf68fa4a0686221455174513ff758dc",
+                    "commit": "476d7d83a2a1818054af940283d0e6be1e6b09e0",
                     "disable-submodules": true
                 },
                 "java-sources.json"
@@ -87,7 +87,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/hrniels/eventix.git",
-                    "commit": "5a758ccead93dca4de97ee955382b80036b62c92",
+                    "commit": "ef1b70e867ab1791ff6c33457b4b3d88d175b69f",
                     "disable-submodules": true
                 },
                 "cargo-sources.json"
